@@ -145,7 +145,7 @@ hacksphere/
 ### 1️⃣ Clone the Repository
 
 ```bash
-git clone https://github.com/your-username/memorylane.git
+git clone https://github.com/sky-033/Hacksphere.git
 cd hacksphere
 ```
 
